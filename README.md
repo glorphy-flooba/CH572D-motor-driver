@@ -1,2 +1,2 @@
-# CH572D-Board
-example board using WCH's CH572 Bluetooth microcontroller
+# a WCH CH572D combined with a TI DRV8835 for (barely) driving a stepper motor
+
